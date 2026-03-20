@@ -1,9 +1,9 @@
-package service;
+package com.fitness.activityservice.service;
 
-import repository.ActivityRepository;
-import dto.ActivityRequest;
-import dto.ActivityResponse;
-import model.Activity;
+import com.fitness.activityservice.repository.ActivityRepository;
+import com.fitness.activityservice.dto.ActivityRequest;
+import com.fitness.activityservice.dto.ActivityResponse;
+import com.fitness.activityservice.model.Activity;
 
 import lombok.RequiredArgsConstructor;
 //import lombok.extern.slf4j.Slf4j;
